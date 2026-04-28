@@ -15,3 +15,4 @@ first add to github:
 	git init
 	git add -A
 	git commit
+	git push
